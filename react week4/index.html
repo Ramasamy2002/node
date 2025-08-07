@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simple Application</title>
+    <script>
+        async function populate(){
+            const response=await fetch('http://localhost:3000/sum?a=20&b=10')
+            const data=await response.json()
+            console.log(data)
+            document.getElementById("divele").innerHTML=data.result
+        }
+        async function calculate(){
+            const response=await fetch("http://localhost:3000/interest?amt=1000&time=2")
+            const data=await response.json()
+            document.getElementById("divint").innerHTML=data.si
+        }
+    </script>
+</head>
+<body>
+    <input id="number1" type="text" placeholder="50">
+    <br><br><br>
+    <input id="number2" type="text" placeholder="40">
+    <br><br><br>
+    <button onclick="populate()">Click Here</button>
+    <br><br>
+    <div id="divele"></div>
+    <br><br>
+    <button onclick="calculate()">simple interest</button>
+    <br><br>
+    <div id="divint"></div>
+</body>
+</html>

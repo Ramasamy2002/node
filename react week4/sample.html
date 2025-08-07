@@ -1,0 +1,31 @@
+<html>
+    <title>
+        testing
+    </title>
+    <head>
+        <script>
+            function calculate(){
+                const data1=document.getElementById("text1").value
+                const data2=document.getElementById("text2").value
+                const divapp=document.createElement("div")
+                divapp.innerText=parseInt(data1)+parseInt(data2)
+                document.getElementById("parent").appendChild(divapp)
+
+            }
+        </script>
+    </head>
+
+    <body>
+        
+        <input type="text" id="text1">
+        <br>
+        <br>
+        <input type="text" id="text2">
+        <br>
+        <br>
+        <button onclick="calculate()">calculate</button>
+        <br>
+        <br>
+        <div id="parent"></div>
+    </body>
+</html>
